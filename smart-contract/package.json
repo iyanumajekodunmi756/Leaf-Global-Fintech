@@ -1,0 +1,33 @@
+{
+  "name": "leaf-global-fintech-smart-contract",
+  "version": "1.0.0",
+  "description": "Stellar smart contracts for Leaf Global Fintech refugee wallet",
+  "main": "src/index.js",
+  "scripts": {
+    "deploy": "node scripts/deploy.js",
+    "test": "jest",
+    "lint": "eslint src/",
+    "build": "babel src -d dist"
+  },
+  "dependencies": {
+    "stellar-sdk": "^12.0.0",
+    "stellar-base": "^10.0.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.23.0",
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "eslint": "^8.50.0",
+    "jest": "^29.7.0"
+  },
+  "keywords": [
+    "stellar",
+    "blockchain",
+    "fintech",
+    "refugee",
+    "wallet"
+  ],
+  "author": "Leaf Global Fintech Team",
+  "license": "MIT"
+}
